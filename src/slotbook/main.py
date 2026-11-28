@@ -5,7 +5,7 @@ from pathlib import Path
 
 def main():
 
-    state_path = Path("exports") / "slobook.json"
+    state_path = Path("exports") / "slotbook.json"
     bookings_by_id = {}
     rooms_by_id = {}
     slots_by_id = {}
@@ -256,7 +256,7 @@ def main():
                         except OSError as error:
                             print(
                                 "Изменение осталось в памяти, "
-                                f"но сохранить его в файл не удалось: {error}"
+                                f"но сохранить его в файл не удалось: {error}"          \
                             )
                         break
                 
