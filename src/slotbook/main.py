@@ -5,7 +5,7 @@ from pathlib import Path
 
 def main():
 
-    state_path = Path("exports") / "slobook.json"
+    state_path = Path("exports") / "slotbook.json"
     bookings_by_id = {}
     rooms_by_id = {}
     slots_by_id = {}
